@@ -1,0 +1,7 @@
+version: '3'
+services:
+  mil_pipeline:
+    build: .
+    volumes:
+      - ./output:/app/output  # persistencia de resultados
+      - ${DATA_DIR:-../data}:/app/data  # ruta al dataset

@@ -1,0 +1,6 @@
+- experiment_name: uni_baseline_shABMIL
+  embedding_dir: /app/data/embeddings_v2/UNI
+  concat_conch_uni: false
+- experiment_name: conch_uni_concat
+  embedding_dir: /app/data/embeddings_v2/CONCH
+  concat_conch_uni: true

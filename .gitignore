@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments
+.venv/
+.env
+
+# Distribution / packaging
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# Data and checkpoints
+output/
+models/
+*.pth
+
+# OS files
+.DS_Store
